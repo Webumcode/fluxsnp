@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tým - Therapie.cz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Therapie.cz</a>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="novinky.html">Novinky</a></li>
+                <li><a href="index.html#discord">Discord</a></li>
+                <li><a href="pravidla.html">Pravidla</a></li>
+                <li><a href="tym.html" class="active">Tým</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <section class="team-section">
+            <div class="section-header">
+                <h2>Náš tým</h2>
+                <p>Lidé, kteří stojí za chodem serveru Therapie.cz</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Majitelé -->
+                <div class="team-category animate">
+                    <h3>👑 Majitel</h3>
+                    <p class="description">Zakladatelé serveru, kteří spojili své síly a vytvořili tu Therapii, kterou všichni tak milujeme.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">StemYk</span>
+                            <span class="member-date">21.03.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">frendlyZ</span>
+                            <span class="member-date">21.03.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vedení -->
+                <div class="team-category animate" style="animation-delay: 0.1s;">
+                    <h3>⭐ Vedení</h3>
+                    <p class="description">Spolu s majiteli vedou server a rozhodují, kam se server bude dál ubírat.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">Gennario</span>
+                            <span class="member-date">05.10.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">ItzStanleex</span>
+                            <span class="member-date">14.09.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technik -->
+                <div class="team-category animate" style="animation-delay: 0.2s;">
+                    <h3>🔧 Technik</h3>
+                    <p class="description">Spravuje technickou část serveru, aby běžel tak, jak má.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">Laky_73</span>
+                            <span class="member-date">17.12.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hl. Admin -->
+                <div class="team-category animate" style="animation-delay: 0.3s;">
+                    <h3>🛡️ Hl. Admin</h3>
+                    <p class="description">Každý má pod sebou správu jednoho herního serveru, kde vede tým.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">J26V5</span>
+                            <span class="member-date">01.05.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">OfroudBoys</span>
+                            <span class="member-date">31.05.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admin -->
+                <div class="team-category animate" style="animation-delay: 0.4s;">
+                    <h3>🛡️ Admin</h3>
+                    <p class="description">Stará se o administraci přiřazeného serveru, je pravou rukou hlavního admina.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">Stefoo420</span>
+                            <span class="member-date">16.09.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">V3pexCZ</span>
+                            <span class="member-date">11.11.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">feRRnandiaz</span>
+                            <span class="member-date">11.11.2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moderátor -->
+                <div class="team-category animate" style="animation-delay: 0.5s;">
+                    <h3>👮 Moderátor</h3>
+                    <p class="description">Moderuje chat, stará se o tickety na discordu, a dohlíží na server.</p>
+                    <div class="member-list">
+                        <div class="member">
+                            <span class="member-name">CharlieSheen7</span>
+                            <span class="member-date">28.07.2025</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">Domiinooo</span>
+                            <span class="member-date">21.01.2026</span>
+                        </div>
+                        <div class="member">
+                            <span class="member-name">saboru666</span>
+                            <span class="member-date">04.01.2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>O nás</h4>
+                <p>Therapie.cz je Minecraft server zaměřený na komunitu, relaxaci a únik od reality.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Rychlé odkazy</h4>
+                <p><a href="novinky.html">Novinky</a></p>
+                <p><a href="pravidla.html">Pravidla</a></p>
+                <p><a href="tym.html">Tým</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Kontakt</h4>
+                <p>Discord: discord.gg/therapie</p>
+                <p>IP: mc.therapie.cz</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Therapie.cz - Všechna práva vyhrazena</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

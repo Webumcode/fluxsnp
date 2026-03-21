@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novinky - Therapie.cz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Therapie.cz</a>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="novinky.html" class="active">Novinky</a></li>
+                <li><a href="index.html#discord">Discord</a></li>
+                <li><a href="pravidla.html">Pravidla</a></li>
+                <li><a href="tym.html">Tým</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <section class="news-section">
+            <div class="section-header">
+                <h2>Novinky</h2>
+                <p>Sledujte nejnovější aktualizace a události na našem serveru</p>
+            </div>
+
+            <div class="news-grid">
+                <!-- News Item 1 -->
+                <article class="news-card animate">
+                    <div class="news-date">
+                        <span>📅</span>
+                        <span>17. ledna 2026</span>
+                    </div>
+                    <h3>Nový web je tady!</h3>
+                    <p>Máme nový web! 🎉 Web Therapie.cz prošel kompletním redesignem – modernější vzhled, přehlednější obsah a spousta nových sekcí, které ti usnadní orientaci a přinesou víc informací o našem serveru. Mrkni, co je nového 👀</p>
+                </article>
+
+                <!-- Add more news items here -->
+                <article class="news-card animate" style="animation-delay: 0.1s;">
+                    <div class="news-date">
+                        <span>📅</span>
+                        <span>15. ledna 2026</span>
+                    </div>
+                    <h3>Aktualizace serveru na verzi 1.21.10</h3>
+                    <p>Server byl úspěšně aktualizován na nejnovější verzi Minecraft 1.21.10. Těšte se na nové funkce a vylepšený výkon!</p>
+                </article>
+
+                <article class="news-card animate" style="animation-delay: 0.2s;">
+                    <div class="news-date">
+                        <span>📅</span>
+                        <span>1. ledna 2026</span>
+                    </div>
+                    <h3>Novoroční event</h3>
+                    <p>Oslavte s námi příchod nového roku speciálním eventem plným odměn a zábavy!</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>O nás</h4>
+                <p>Therapie.cz je Minecraft server zaměřený na komunitu, relaxaci a únik od reality.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Rychlé odkazy</h4>
+                <p><a href="novinky.html">Novinky</a></p>
+                <p><a href="pravidla.html">Pravidla</a></p>
+                <p><a href="tym.html">Tým</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Kontakt</h4>
+                <p>Discord: discord.gg/therapie</p>
+                <p>IP: mc.therapie.cz</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Therapie.cz - Všechna práva vyhrazena</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

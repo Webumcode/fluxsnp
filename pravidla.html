@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pravidla - Therapie.cz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Therapie.cz</a>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="novinky.html">Novinky</a></li>
+                <li><a href="index.html#discord">Discord</a></li>
+                <li><a href="pravidla.html" class="active">Pravidla</a></li>
+                <li><a href="tym.html">Tým</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main style="padding-top: 100px;">
+        <section class="rules-section">
+            <div class="section-header">
+                <h2>Pravidla</h2>
+                <p>Seznam pravidel, která musí všichni hráči dodržovat</p>
+            </div>
+
+            <div class="rules-list">
+                <!-- Rule 1 -->
+                <div class="rule-item active">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">1</span> Všeobecné herní podmínky a pravidla</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p><strong>1.1</strong> Všechen herní obsah (včetně herních peněz, účtů, předmětů, postavených bloků) je majetkem sítě Therapie.cz a hráč nemá nárok na jejich vrácení nebo odškodnění v případě jejich ztráty či smazání.</p>
+                            <p><strong>1.2</strong> Administrátorský tým nenese odpovědnost a nehradí škody způsobené nedodržováním pravidel.</p>
+                            <p><strong>1.3</strong> Poskytovatel má právo zamezit přístup uživateli na herní server v případě poškozování serveru nebo porušování pravidel.</p>
+                            <p><strong>1.4</strong> Majitel sítě Therapie.cz může kdykoli zamezit uživateli přístup na celou síť i všechny její podslužby bez udání důvodu.</p>
+                            <p><strong>1.5</strong> Náš administrativní tým si vyhrazuje právo na změnu nebo úpravu pravidel.</p>
+                            <p><strong>1.6</strong> Všichni hráči musí dodržovat platné zákony České republiky na všech platformách a podslužbách našeho projektu Therapie.cz.</p>
+                            <p><strong>1.7</strong> Připojením na herní síť Therapie.cz a její podslužby (např. Discord server) uživatel automaticky souhlasí s podmínkami GDPR.</p>
+                            <p><strong>1.8</strong> Je zakázáno útočit na server jakýmikoli způsoby, včetně těch, které jsou v rozporu se zákonem (např. DDoS).</p>
+                            <p><strong>1.9</strong> Je přísně zakázáno úmyslně ničit ekonomiku na serveru nebo v podslužbách sítě Therapie.cz.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 2 -->
+                <div class="rule-item">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">2</span> Finanční podpora</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p><strong>2.1</strong> Hráč může podpořit server finančním příspěvkem nebo zakoupením výhod do hry.</p>
+                            <p><strong>2.2</strong> Peníze, za které byly zakoupeny herní měny nebo jiné výhody, nelze vrátit.</p>
+                            <p><strong>2.3</strong> Poskytovatel má právo v případě poškozování serveru nebo porušování pravidel smazat herní účet nebo odebrat zakoupené výhody.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 3 -->
+                <div class="rule-item">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">3</span> Herní účty</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p><strong>3.1</strong> Je zakázáno vlastnit více než 1 účet/IP adresu (výjimka: sdílená IP s členem rodiny).</p>
+                            <p><strong>3.2</strong> Je zakázáno vypůjčovat herní účet.</p>
+                            <p><strong>3.3</strong> Jakýkoli převod speciálních výhod, herních skillů nebo levelů není možný.</p>
+                            <p><strong>3.4</strong> Je zakázáno sdělovat své přístupové heslo k účtu.</p>
+                            <p><strong>3.5</strong> Je přísně zakázáno prodávat nebo kupovat herní účet výměnou za herní nebo reálný zisk.</p>
+                            <p><strong>3.6</strong> Je zakázáno obcházet herní ban jakýmikoli způsoby.</p>
+                            <p><strong>3.7</strong> Je přísně zakázáno pokoušet se připojit na cizí účet.</p>
+                            <p><strong>3.8</strong> Je zakázáno se odpojit během kontroly nebo zmražení (Freeze).</p>
+                            <p><strong>3.9</strong> Je zakázáno používat nickname s vulgárními, xenofobními, rasistickými nebo diskriminačními výrazy.</p>
+                            <p><strong>3.10</strong> Je přísně zakázáno používat nevhodný skin.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 4 -->
+                <div class="rule-item">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">4</span> Chat</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p><strong>4.1</strong> Ke všem členům týmu se chováme s respektem.</p>
+                            <p><strong>4.2</strong> Je zakázáno vydávat se za člena Admin týmu nebo veřejně známou osobu.</p>
+                            <p><strong>4.3</strong> Je zakázáno jakkoliv poškozovat server v chatu.</p>
+                            <p><strong>4.4</strong> Je zakázáno spamovat v globálním chatu, /msg a jiných příkazech.</p>
+                            <p><strong>4.5</strong> Je zakázáno žádat administrátory o herní předměty, peníze, VIP a jiné výhody.</p>
+                            <p><strong>4.6</strong> Je zakázáno šířit úmyslnou reklamu na cizí servery nebo stránky.</p>
+                            <p><strong>4.7</strong> Názvy skupin a residencí nesmí obsahovat vulgární výrazy.</p>
+                            <p><strong>4.8</strong> Je zakázáno urážet ostatní hráče nebo používat sprostá slova.</p>
+                            <p><strong>4.9</strong> Je zakázáno slovně útočit na jednotlivé hráče nebo skupiny.</p>
+                            <p><strong>4.10</strong> Je přísně zakázáno zneužívat systém ticketů.</p>
+                            <p><strong>4.11</strong> Je zakázáno podkopávat stabilitu sítě Therapie.cz.</p>
+                            <p><strong>4.12</strong> Je zakázáno posílat odkazy, které nesouvisejí se sítí Therapie.cz.</p>
+                            <p><strong>4.13</strong> Je přísně zakázáno nabádat hráče k porušování pravidel.</p>
+                            <p><strong>4.14</strong> Je zakázáno bezdůvodně zahlcovat hlavní chat.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 5 -->
+                <div class="rule-item">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">5</span> Chyby ve hře</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p>Hráč je povinen neprodleně nahlásit chyby. Úmyslné využívání povede k permanentnímu banu.</p>
+                            <p><strong>5.1</strong> Chyby v pluginech.</p>
+                            <p><strong>5.2</strong> Chyby, které vás zvýhodní před ostatními hráči.</p>
+                            <p><strong>5.3</strong> Chyby umožňující duplikaci předmětů.</p>
+                            <p><strong>5.4</strong> Chyby umožňující rychlejší postup.</p>
+                            <p><strong>5.5</strong> Chyby umožňující získání peněz.</p>
+                            <p><strong>5.6</strong> Jakékoliv další nestandardní chování.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rule 6 -->
+                <div class="rule-item">
+                    <div class="rule-header" onclick="toggleRule(this)">
+                        <h3><span class="rule-number">6</span> Módy a jiné věci</h3>
+                        <span class="rule-toggle">+</span>
+                    </div>
+                    <div class="rule-content">
+                        <div class="rule-content-inner">
+                            <p><strong>6.1</strong> Je zakázáno používat modifikace zvýhodňující hráče (Hack Client, Macro, X-Ray, Fly, Kill-Aura, atd.).</p>
+                            <p><strong>6.2</strong> Přísně zakázáno: AutoClick, DoubleClick, TripleClick, ButterflyClick, Bawlclicking, ScrollClick, DragClick, Macro.</p>
+                            <p><strong>6.3</strong> Je zakázáno používat podpůrné nebo zvýhodňující programy/módy/clienty.</p>
+                            <p><strong>6.4</strong> Nestandardní módy mohou vést k banu.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>O nás</h4>
+                <p>Therapie.cz je Minecraft server zaměřený na komunitu, relaxaci a únik od reality.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Rychlé odkazy</h4>
+                <p><a href="novinky.html">Novinky</a></p>
+                <p><a href="pravidla.html">Pravidla</a></p>
+                <p><a href="tym.html">Tým</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Kontakt</h4>
+                <p>Discord: discord.gg/therapie</p>
+                <p>IP: mc.therapie.cz</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Therapie.cz - Všechna práva vyhrazena</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
